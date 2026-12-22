@@ -1,0 +1,41 @@
+name: encrypted_floor
+description: >-
+  A Floor-style SQLite ORM for Flutter with AES-256 full-database encryption
+  via SQLCipher and keys held in the Android Keystore or iOS Keychain.
+version: 1.0.0
+homepage: https://github.com/your-username/encrypted_floor
+repository: https://github.com/your-username/encrypted_floor
+issue_tracker: https://github.com/your-username/encrypted_floor/issues
+topics:
+  - database
+  - sqlite
+  - encryption
+  - orm
+  - persistence
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+platforms:
+  android:
+  ios:
+  macos:
+
+# The generator lives in lib/, so its packages must be regular dependencies.
+# None of them are compiled into your app.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ">=9.2.4 <11.0.0"
+  sqflite_sqlcipher: ">=2.2.1 <4.0.0"
+  path: ">=1.8.3 <2.0.0"
+  analyzer: ">=5.12.0 <7.0.0"
+  build: ">=2.4.0 <3.0.0"
+  source_gen: ">=1.4.0 <2.0.0"
+
+dev_dependencies:
+  build_runner: ">=2.4.5 <3.0.0"
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ">=2.0.2 <7.0.0"
