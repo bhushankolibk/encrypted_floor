@@ -3,9 +3,9 @@ description: >-
   A Floor-style SQLite ORM for Flutter with AES-256 full-database encryption
   via SQLCipher and keys held in the Android Keystore or iOS Keychain.
 version: 1.0.0
-homepage: https://github.com/your-username/encrypted_floor
-repository: https://github.com/your-username/encrypted_floor
-issue_tracker: https://github.com/your-username/encrypted_floor/issues
+homepage: https://github.com/bhushankolibk/encrypted_floor
+repository: https://github.com/bhushankolibk/encrypted_floor
+issue_tracker: https://github.com/bhushankolibk/encrypted_floor/issues
 topics:
   - database
   - sqlite
